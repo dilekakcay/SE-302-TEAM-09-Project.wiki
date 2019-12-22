@@ -7,6 +7,6 @@
 
 # Scope
 
-        The program will be able to keep added .bib files. Bibtex includes tags for articles, journals, miscellanous and such. It will be pretty simple to use and have a clean surface. SE302 teachers, authors and article researchers can use this simple program to put everything clearly on the table.
+        The program will be able to keep added .bib files. Bibtex includes tags for articles, journals, miscellanous and such. It will be pretty simple to use and have a clean surface. SE302 teachers, authors and article researchers can use this simple program to put everything clearly on the table. Also The main purpose of the project is to make bibliography records more reachable for publishers and to facilitate the creation of new Bib-TeX
 
 ## DOWNLOAD LINK
