@@ -4,10 +4,8 @@
 
 ***
 
-
-
 ## **_BIBTEX LIBRARY_**
- Bibtex includes tags for articles, journals, miscellanous and such. It will be pretty simple 
+
 
 # Scope
 
