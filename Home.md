@@ -4,8 +4,6 @@
 
 ***
 
-## **_BIBTEX LIBRARY_**
-
 
 # Scope
 
